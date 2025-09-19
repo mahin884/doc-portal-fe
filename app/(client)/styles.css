@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import 'nextra-theme-docs/style.css';
+@variant dark (&:where(.dark *));
+
+/* Ensure Nextra's heading anchor observer has a valid rootMargin */
+
+
+
+/* Clean OpenAPI layout with Scalar */
+.openapi-doc {
+  margin: 16px 0;
+}
+
+.openapi-doc .scalar-app {
+  font-family: inherit !important;
+}
+

@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# search index
+_pagefind/
+public/_pagefind/
+.next/server/app/_search-index/

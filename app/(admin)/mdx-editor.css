@@ -1,0 +1,15 @@
+/* Basic prose styles for MDXEditor content area */
+.mdx-prose {
+    line-height: 1.7;
+  }
+  .mdx-prose h1 { font-size: 1.75rem; font-weight: 700; margin: 1.25rem 0 .75rem; }
+  .mdx-prose h2 { font-size: 1.5rem; font-weight: 700; margin: 1rem 0 .5rem; }
+  .mdx-prose h3 { font-size: 1.25rem; font-weight: 600; margin: .75rem 0 .5rem; }
+  .mdx-prose p { margin: .5rem 0; }
+  .mdx-prose blockquote { border-left: 4px solid #e5e7eb; padding-left: .75rem; color: #6b7280; }
+  .mdx-prose code { background: #f3f4f6; padding: .15rem .35rem; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+  .mdx-prose pre { background: #0b1021; color: #e5e7eb; padding: .75rem; border-radius: 8px; overflow-x: auto; }
+  .mdx-prose table { width: 100%; border-collapse: collapse; margin: .75rem 0; }
+  .mdx-prose th, .mdx-prose td { border: 1px solid #e5e7eb; padding: .5rem .6rem; }
+  .mdx-prose img { max-width: 100%; height: auto; border-radius: 6px; }
+  
